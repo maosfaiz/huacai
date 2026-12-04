@@ -1,0 +1,16 @@
+# 这些文件不作为静态资源上传/暴露
+.git
+.gitignore
+.github
+node_modules
+wrangler.jsonc
+wrangler.toml
+package.json
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+.assetsignore
+README.md
+LICENSE
+.DS_Store
+*.log

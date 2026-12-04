@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="毛豆">
+  <g transform="rotate(-14 60 60)">
+    <rect x="12" y="26" width="96" height="22" rx="11" fill="#7fb069"/>
+    <circle cx="32" cy="37" r="6.5" fill="#b4da98"/><circle cx="60" cy="37" r="6.5" fill="#b4da98"/><circle cx="88" cy="37" r="6.5" fill="#b4da98"/>
+    <rect x="12" y="52" width="96" height="22" rx="11" fill="#6aa055"/>
+    <circle cx="32" cy="63" r="6.5" fill="#a3cc86"/><circle cx="60" cy="63" r="6.5" fill="#a3cc86"/><circle cx="88" cy="63" r="6.5" fill="#a3cc86"/>
+    <rect x="12" y="78" width="96" height="22" rx="11" fill="#7fb069"/>
+    <circle cx="32" cy="89" r="6.5" fill="#b4da98"/><circle cx="60" cy="89" r="6.5" fill="#b4da98"/><circle cx="88" cy="89" r="6.5" fill="#b4da98"/>
+  </g>
+</svg>

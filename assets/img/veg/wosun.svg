@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="莴笋">
+  <path d="M48 56c-12-14-14-32-8-46 12 10 16 28 14 46z" fill="#2f7d52"/>
+  <path d="M72 56c12-14 14-32 8-46-12 10-16 28-14 46z" fill="#57a377"/>
+  <path d="M60 58V12" stroke="#2f7d52" stroke-width="7" stroke-linecap="round"/>
+  <path d="M50 108h20l5-54H45z" fill="#b8e0c5"/>
+  <g stroke="#8fc9a3" stroke-width="2.5" stroke-linecap="round">
+    <path d="M50 66h20M49 78h22M48 90h24"/>
+  </g>
+</svg>

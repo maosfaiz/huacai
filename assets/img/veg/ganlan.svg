@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="甘蓝">
+  <circle cx="60" cy="62" r="44" fill="#7fbf95"/>
+  <path d="M60 18c-20 8-30 26-30 44s10 36 30 44z" fill="#9fd0b0"/>
+  <path d="M60 18c20 8 30 26 30 44s-10 36-30 44z" fill="#6aae82"/>
+  <circle cx="60" cy="62" r="24" fill="#dcebe0"/>
+  <circle cx="60" cy="62" r="13" fill="#f2f8f3"/>
+  <g stroke="#4f9a6c" stroke-width="2.4" stroke-linecap="round" fill="none">
+    <path d="M60 18v16M60 90v16M16 62h16M88 62h16"/>
+    <path d="M29 31l11 11M80 82l11 11M91 31L80 42M40 82L29 93"/>
+  </g>
+</svg>

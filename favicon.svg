@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="华采蔬菜代办">
+  <rect width="64" height="64" rx="15" fill="#1b5e3a"/>
+  <path d="M32 52C18 52 8 43 7 29c7 2 12 6 15 11 2-4 5-6 10-6s8 2 10 6c3-5 8-9 15-11-1 14-11 23-25 23z" fill="#2f7d52"/>
+  <g fill="#fffdf5">
+    <circle cx="21" cy="27" r="8"/><circle cx="43" cy="27" r="8"/><circle cx="32" cy="21" r="9"/><circle cx="32" cy="32" r="8.5"/>
+  </g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="大白菜">
+  <path d="M60 114c-28 0-40-20-40-44 0-16 8-28 20-32-2-12 6-22 20-22s22 10 20 22c12 4 20 16 20 32 0 24-12 44-40 44z" fill="#5fa877"/>
+  <path d="M60 112c-19 0-28-16-28-40 0-22 12-48 28-48s28 26 28 48c0 24-9 40-28 40z" fill="#cfe6d6"/>
+  <path d="M60 108V36" stroke="#fffdf5" stroke-width="7" stroke-linecap="round"/>
+  <g stroke="#fffdf5" stroke-width="4.2" stroke-linecap="round">
+    <path d="M60 104L42 78M60 104L78 78M60 86L46 62M60 86L74 62"/>
+  </g>
+  <path d="M60 24c-8 0-14 6-14 14 0 8 6 14 14 14s14-6 14-14c0-8-6-14-14-14z" fill="#e6f3ea"/>
+</svg>

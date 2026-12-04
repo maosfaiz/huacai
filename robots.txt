@@ -1,0 +1,5 @@
+# 部署后请把 huacai.example.com 替换为正式域名
+User-agent: *
+Allow: /
+
+Sitemap: https://huacai.example.com/sitemap.xml

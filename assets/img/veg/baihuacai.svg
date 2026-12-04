@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="白花菜">
+  <path d="M60 114C30 114 10 92 8 60c14 4 24 12 30 24 4-10 10-16 22-16s18 6 22 16c6-12 16-20 30-24-2 32-20 54-52 54z" fill="#2f7d52"/>
+  <path d="M60 114c-18 0-32-8-40-24 12 5 22 6 28 4 5-2 7-7 12-7s7 5 12 7c6 2 16 1 28-4-8 16-22 24-40 24z" fill="#1b5e3a"/>
+  <ellipse cx="60" cy="50" rx="40" ry="34" fill="#fffdf5"/>
+  <g fill="none" stroke="#e9dfc4" stroke-width="2.4" stroke-linecap="round">
+    <path d="M32 44c6-8 16-10 24-6"/><path d="M62 34c8-3 16 0 20 6"/>
+    <path d="M36 62c8 5 18 5 26 1"/><path d="M66 58c8 4 16 3 22-2"/>
+    <path d="M52 30c4-4 10-4 14 0"/><path d="M48 76c6 3 14 3 20 0"/>
+  </g>
+  <g fill="#f1e8cf">
+    <circle cx="46" cy="48" r="4"/><circle cx="68" cy="44" r="4.5"/><circle cx="58" cy="62" r="4"/><circle cx="40" cy="58" r="3"/><circle cx="80" cy="56" r="3"/>
+  </g>
+</svg>

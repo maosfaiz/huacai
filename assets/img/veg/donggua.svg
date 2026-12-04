@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="冬瓜">
+  <path d="M104 58c8-2 10-10 10-16" stroke="#7a9a54" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <ellipse cx="60" cy="62" rx="48" ry="34" fill="#2a6146"/>
+  <ellipse cx="58" cy="58" rx="42" ry="28" fill="#3f8560"/>
+  <g fill="#dcebe0" opacity=".55">
+    <circle cx="38" cy="50" r="3"/><circle cx="52" cy="44" r="3"/><circle cx="68" cy="46" r="3"/><circle cx="82" cy="52" r="3"/><circle cx="46" cy="64" r="3"/><circle cx="62" cy="62" r="3"/><circle cx="78" cy="68" r="3"/>
+  </g>
+</svg>
